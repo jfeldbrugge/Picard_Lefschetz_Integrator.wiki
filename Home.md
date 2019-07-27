@@ -48,4 +48,4 @@ till the integral has reached a given accuracy. The resulting thimbles for vario
 
 The resulting integral matches the known interference pattern
 
-[[Interference.png]]
+[[figures/Interference.png]]
