@@ -1,1 +1,0 @@
-<img src="figures/Interference.png" height="300" />
