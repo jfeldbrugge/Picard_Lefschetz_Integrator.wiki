@@ -49,10 +49,8 @@ Note that for a given <a href="https://www.codecogs.com/eqnedit.php?latex=\nu" t
 
 till the integral has reached a given accuracy. The resulting thimbles for various <a href="https://www.codecogs.com/eqnedit.php?latex=\nu" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\nu" title="\nu" /></a> are plotted in the figure
 
-[[figures/Thimble.gif]]
-[[figures/Thimble_nu=50.gif]]
-[[figures/Thimble_nu=100.gif]]
-[[figures/Thimble_nu=500.gif]]
+[[figures/Refined.gif]]
+
 
 The resulting integral matches the known interference pattern
 
