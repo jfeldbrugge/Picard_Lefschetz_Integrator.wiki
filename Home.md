@@ -13,7 +13,19 @@ The algorithm depends on a number variables:
 * The accuracy goal of the integrator <a href="https://www.codecogs.com/eqnedit.php?latex=p" target="_blank"><img src="https://latex.codecogs.com/gif.latex?p" title="p" /></a>
 
 ## Flowing the integration domain
-We consider an example of a lens described in the Readme page. We represent the real line by a number of line segments <a href="https://www.codecogs.com/eqnedit.php?latex=(x_0,x_1),&space;(x_1,x_2),&space;\dots,&space;(x_{n-1},x_n)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?(x_0,x_1),&space;(x_1,x_2),&space;\dots,&space;(x_{n-1},x_n)" title="(x_0,x_1), (x_1,x_2), \dots, (x_{n-1},x_n)" /></a> ranging from <a href="https://www.codecogs.com/eqnedit.php?latex=x_0=x_{min}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?x_0=x_{min}" title="x_0=x_{min}" /></a> to <a href="https://www.codecogs.com/eqnedit.php?latex=x_n=x_{max}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?x_n=x_{max}" title="x_n=x_{max}" /></a> with steps <a href="https://www.codecogs.com/eqnedit.php?latex=\delta" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\delta" title="\delta" /></a>. We implement the flow of the thimble 
+We consider an example of a lens described in the Readme page, 
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\Psi(\mu;\nu)=\sqrt{\frac{\nu}{\pi}}\int&space;e^{i\phi(x;\mu)\nu}\mathrm{d}x" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\Psi(\mu;\nu)=\sqrt{\frac{\nu}{\pi}}\int&space;e^{i\phi(x;\mu)\nu}\mathrm{d}x" title="\Psi(\mu;\nu)=\sqrt{\frac{\nu}{\pi}}\int e^{i\phi(x;\mu)\nu}\mathrm{d}x" /></a>
+
+with the exponent 
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=i\phi(x;\mu)\nu&space;=&space;i&space;\left[(x-\mu)^2&space;&plus;&space;\frac{\alpha}{1&plus;x^2}&space;\right&space;]\nu" target="_blank"><img src="https://latex.codecogs.com/gif.latex?i\phi(x;\mu)\nu&space;=&space;i&space;\left[(x-\mu)^2&space;&plus;&space;\frac{\alpha}{1&plus;x^2}&space;\right&space;]\nu" title="i\phi(x;\mu)\nu = i \left[(x-\mu)^2 + \frac{\alpha}{1+x^2} \right ]\nu" /></a>
+
+where <a href="https://www.codecogs.com/eqnedit.php?latex=\alpha&space;=&space;2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\alpha&space;=&space;2" title="\alpha = 2" /></a>. We write the exponent in terms of a real and an imaginary part
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=i\phi(x;\mu)&space;=&space;h(x;\mu)&space;&plus;&space;i&space;H(x;\mu)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?i\phi(x;\mu)&space;=&space;h(x;\mu)&space;&plus;&space;i&space;H(x;\mu)" title="i\phi(x;\mu) = h(x;\mu) + i H(x;\mu)" /></a>
+
+We start the analysis by approximating the real line by a number of line segments <a href="https://www.codecogs.com/eqnedit.php?latex=(x_0,x_1),&space;(x_1,x_2),&space;\dots,&space;(x_{n-1},x_n)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?(x_0,x_1),&space;(x_1,x_2),&space;\dots,&space;(x_{n-1},x_n)" title="(x_0,x_1), (x_1,x_2), \dots, (x_{n-1},x_n)" /></a> ranging from <a href="https://www.codecogs.com/eqnedit.php?latex=x_0=x_{min}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?x_0=x_{min}" title="x_0=x_{min}" /></a> to <a href="https://www.codecogs.com/eqnedit.php?latex=x_n=x_{max}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?x_n=x_{max}" title="x_n=x_{max}" /></a> with steps <a href="https://www.codecogs.com/eqnedit.php?latex=\delta" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\delta" title="\delta" /></a>. We implement the flow of the thimble 
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{\partial&space;\gamma_\lambda(x)}{\partial&space;\lambda}&space;=&space;-&space;\nabla_x&space;h[\gamma_\lambda(x))]" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{\partial&space;\gamma_\lambda(x)}{\partial&space;\lambda}&space;=&space;-&space;\nabla_x&space;h[\gamma_\lambda(x))]" title="\frac{\partial \gamma_\lambda(x)}{\partial \lambda} = - \nabla_x h[\gamma_\lambda(x))]" /></a>
 
