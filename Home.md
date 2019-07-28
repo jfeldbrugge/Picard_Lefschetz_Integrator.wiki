@@ -51,7 +51,6 @@ till the integral has reached a given accuracy. The resulting thimbles for vario
 
 [[figures/Refined.gif]]
 
-
 The resulting integral matches the known interference pattern
 
 [[figures/Interference.png]]
