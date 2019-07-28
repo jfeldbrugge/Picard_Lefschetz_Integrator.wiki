@@ -48,7 +48,7 @@ This algorithm flows the original integration domain to the Lefschetz thimble, a
 [[figures/Flow.gif]]
 
 ## Integrating along the thimble
-Given an approximation of the thimble, we approximate the integral along the thimble with the sum (the trapezoidal rule)
+Given a course approximation of the Lefschetz thimble, we approximate the integral with the finte sum, using the trapezoidal rule
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\sqrt{\frac{\nu}{\pi}}\sum_i&space;\frac{1}{2}&space;\left(e^{i\phi(x_i;\mu)\nu}&plus;e^{i\phi(x_{i&plus;1};\mu)\nu}&space;\right&space;)(x_{i&plus;1}-x_i)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\sqrt{\frac{\nu}{\pi}}\sum_i&space;\frac{1}{2}&space;\left(e^{i\phi(x_i;\mu)\nu}&plus;e^{i\phi(x_{i&plus;1};\mu)\nu}&space;\right&space;)(x_{i&plus;1}-x_i)" title="\sqrt{\frac{\nu}{\pi}}\sum_i \frac{1}{2} \left(e^{i\phi(x_i;\mu)\nu}+e^{i\phi(x_{i+1};\mu)\nu} \right )(x_{i+1}-x_i)" /></a>
 
