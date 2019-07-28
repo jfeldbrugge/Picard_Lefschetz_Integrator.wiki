@@ -57,6 +57,6 @@ We approximate the integral for general <a href="https://www.codecogs.com/eqnedi
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=I(\mu;\nu)&space;=&space;|\Psi(\mu;\nu)|^2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?I(\mu;\nu)&space;=&space;|\Psi(\mu;\nu)|^2" title="I(\mu;\nu) = |\Psi(\mu;\nu)|^2" /></a>
 
-consisting of a single- and a triple-image region and an interference pattern
+consisting of a single- and a triple-image region and an interference pattern.
 
 [[figures/Interference.png]]
