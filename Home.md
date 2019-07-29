@@ -52,7 +52,7 @@ Given a coarse approximation of the Lefschetz thimble, we approximate the integr
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\sqrt{\frac{\nu}{\pi}}\sum_i&space;\frac{1}{2}&space;\left(e^{i\phi(x_i;\mu)\nu}&plus;e^{i\phi(x_{i&plus;1};\mu)\nu}&space;\right&space;)(x_{i&plus;1}-x_i)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\sqrt{\frac{\nu}{\pi}}\sum_i&space;\frac{1}{2}&space;\left(e^{i\phi(x_i;\mu)\nu}&plus;e^{i\phi(x_{i&plus;1};\mu)\nu}&space;\right&space;)(x_{i&plus;1}-x_i)" title="\sqrt{\frac{\nu}{\pi}}\sum_i \frac{1}{2} \left(e^{i\phi(x_i;\mu)\nu}+e^{i\phi(x_{i+1};\mu)\nu} \right )(x_{i+1}-x_i)" /></a>
 
-Note that for large frequencies, <a href="https://www.codecogs.com/eqnedit.php?latex=\nu" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\nu" title="\nu" /></a>, the thimble is typically to course. We for this reason refine the tesselation of the thimble by:
+Note that for large frequencies, <a href="https://www.codecogs.com/eqnedit.php?latex=\nu" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\nu" title="\nu" /></a>, the thimble is typically too coarse. We for this reason refine the tesselation of the thimble by:
 
 * removing segments for which <a href="https://www.codecogs.com/eqnedit.php?latex=h(x_i;\mu)&space;\nu&space;<&space;h_t" target="_blank"><img src="https://latex.codecogs.com/gif.latex?h(x_i;\mu)&space;\nu&space;<&space;h_t" title="h(x_i;\mu) \nu < h_t" /></a>
 * subdividing the segments <a href="https://www.codecogs.com/eqnedit.php?latex=(x_i,&space;x_{i&plus;1})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?(x_i,&space;x_{i&plus;1})" title="(x_i, x_{i+1})" /></a> by 
