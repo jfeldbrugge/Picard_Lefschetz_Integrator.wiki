@@ -31,7 +31,7 @@ and start the analysis by approximating the real line by a number of line segmen
 
 by displacing the points <a href="https://www.codecogs.com/eqnedit.php?latex=x_i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?x_i" title="x_i" /></a> using the Euler method
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=x_i&space;\mapsto&space;x_i&space;-&space;\nabla_x&space;h[x_i]&space;\tau" target="_blank"><img src="https://latex.codecogs.com/gif.latex?x_i&space;\mapsto&space;x_i&space;-&space;\nabla_x&space;h[x_i]&space;\tau" title="x_i \mapsto x_i - \nabla_x h[x_i] \tau" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=x_i&space;\mapsto&space;x_i&space;-&space;\|\nabla_x&space;h[x_i]&space;\|&space;\tau" target="_blank"><img src="https://latex.codecogs.com/gif.latex?x_i&space;\mapsto&space;x_i&space;-&space;\|\nabla_x&space;h[x_i]&space;\|&space;\tau" title="x_i \mapsto x_i - \|\nabla_x h[x_i] \| \tau" /></a>
 
 Note that this naive implementation of the flow does not suffice to flow the original integration domain to the thimble, as the points flow towards the poles of the exponent. We amend the flow with the following rules:
 
